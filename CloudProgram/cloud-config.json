@@ -1,0 +1,19 @@
+{
+  "appSelected": {
+    "appId": "6917581159755844803",
+    "appName": "mycloud_school",
+    "deviceTypes": [
+      {
+        "appAdapters": "5",
+        "deviceType": 4
+      }
+    ],
+    "enableSites": "CN",
+    "installationFree": 0,
+    "packageType": 7,
+    "projectId": "461323198430207130",
+    "projectName": "myother_school",
+    "siteId": "CN"
+  },
+  "teamId": "30086000625489826"
+}

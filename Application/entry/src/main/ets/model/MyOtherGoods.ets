@@ -1,0 +1,35 @@
+export default class MyGoods{
+  id:string
+  categoryname:string
+  name:string
+  mytime:string
+  company:string
+  total:string
+  myobject:string
+  serial:string
+  person:string
+  link:string
+  constructor(
+    id:string,
+    categoryname:string,
+    name:string,
+    mytime:string,
+    company:string,
+    total:string,
+    myobject:string,
+    serial:string,
+    person:string,
+    link:string,
+  ){
+    this.id=id
+    this.categoryname=categoryname
+    this.name=name
+    this.mytime=mytime
+    this.company=company
+    this.total=total
+    this.myobject=myobject
+    this.serial=serial
+    this.person=person
+    this.link=link
+  }
+}

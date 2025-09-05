@@ -1,0 +1,15 @@
+{
+  "src": [
+    "pages/myIndex",
+    "pages/Index",
+    "pages/login",
+    "pages/start",
+    "pages/detail",
+    "pages/mycar",
+    "pages/register",
+    "pages/myusermanger",
+    "pages/myordermanager",
+    "pages/mysuggest",
+    "pages/mybluetooth"
+  ]
+}
